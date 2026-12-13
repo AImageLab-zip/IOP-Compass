@@ -36,9 +36,9 @@ faster. Both are selectable in the viewer.
 
 ## Dataset & Weights
 
-> **Download:** <https://ditto.ing.unimore.it/iop-compass/>
+> **Dataset:** <https://ditto.ing.unimore.it/iop-compass/>
 >
-> Note: for model weights drop us an email at federico.bolelli[at]unimore.it 
+> **Weights:** can be requested at <https://ditto.ing.unimore.it/weights/iop-compass/> 
 
 ### Where everything goes
 
