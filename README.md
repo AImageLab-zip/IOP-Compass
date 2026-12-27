@@ -76,7 +76,7 @@ git-ignored, so nothing you put there can be committed by accident.
 | `view_classifier.pt` | ResNet18 five-view orientation classifier — assigns each photograph its clinical view |
 | `maskrcnn.pt` | Mask R-CNN R50-FPN tooth-instance segmenter |
 
-They are emailed under the name of the training run that produced them, so rename or
+They are distributed under the name of the training run that produced them, so rename or
 symlink them to the two names above — the viewer does no filename guessing and will
 refuse to start otherwise:
 
